@@ -26,7 +26,8 @@ widget *replaces* `omarchy.audio` rather than sitting beside it. Leaving both
 enabled is harmless — they use separate IPC targets and do not fight — but you
 will have two audio widgets in your bar.
 
-Requires PipeWire, which is Omarchy's default.
+Requires Omarchy 4.6 or later, and PipeWire, which is Omarchy's default. On
+Omarchy 4.0 to 4.5, check out commit `bbec27f` after adding it.
 
 ### Removing it
 
